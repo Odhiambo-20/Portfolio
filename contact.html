@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+    Developer: Alex
+    Date: August 10, 2025
+    File Name: contact.html
+    Description: Contact page with comprehensive user form - Assessment 5 (Corrected)
+    Updates: Fixed form structure, validation, and JavaScript integration
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - Alex Portfolio</title>
+    
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-img">AP</div>
+                    <h1>Alex Portfolio</h1>
+                </div>
+                <!-- Main Navigation -->
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="interests.html">Interests</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html" class="active">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Page Title Section -->
+            <section class="page-title">
+                <h1>Contact Me</h1>
+                <p>Ready to start a project or just want to chat about web development? I'd love to hear from you!</p>
+            </section>
+
+            <!-- Contact Form Section -->
+            <section class="contact-form-section">
+                <h2>Get In Touch - Project Inquiry Form</h2>
+                <p>Please fill out this form to share your project details or request information about my services.</p>
+                
+                <!-- Main Contact Form with all required elements -->
+                <form id="webForm" action="#">
+                    <!-- Personal Information Fieldset -->
+                    <fieldset class="form-fieldset">
+                        <legend>Personal Information</legend>
+                        
+                        <!-- Name Fields -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Information -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="emailAddress">Email Address *</label>
+                                <input type="email" id="emailAddress" name="emailAddress" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phoneNumber">Phone Number</label>
+                                <input type="tel" id="phoneNumber" name="phoneNumber">
+                            </div>
+                        </div>
+                        
+                        <!-- Company Information -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="companyName">Company/Organization</label>
+                                <input type="text" id="companyName" name="companyName">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="websiteUrl">Current Website (if applicable)</label>
+                                <input type="url" id="websiteUrl" name="websiteUrl" placeholder="https://example.com">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Project Details Fieldset -->
+                    <fieldset class="form-fieldset">
+                        <legend>Project Information</legend>
+                        
+                        <!-- Project Type Selection -->
+                        <div class="form-group">
+                            <label for="projectType">Project Type *</label>
+                            <select id="projectType" name="projectType" required>
+                                <option value="">-- Please select a project type --</option>
+                                <option value="new-website">New Website Development</option>
+                                <option value="website-redesign">Website Redesign</option>
+                                <option value="web-application">Web Application</option>
+                                <option value="ecommerce">E-commerce Platform</option>
+                                <option value="responsive-upgrade">Mobile/Responsive Upgrade</option>
+                                <option value="maintenance">Website Maintenance</option>
+                                <option value="consultation">Technical Consultation</option>
+                                <option value="other">Other (please specify in description)</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Services Needed (Checkboxes) -->
+                        <div class="form-group">
+                            <span class="form-label">Services Needed (select all that apply) *</span>
+                            <div class="checkbox-group">
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="frontendDev" name="services" value="frontend-development">
+                                    <label for="frontendDev">Frontend Development (HTML, CSS, JavaScript)</label>
+                                </div>
+                                
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="responsiveDesign" name="services" value="responsive-design">
+                                    <label for="responsiveDesign">Responsive Design &amp; Mobile Optimization</label>
+                                </div>
+                                
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="uiuxDesign" name="services" value="ui-ux-design">
+                                    <label for="uiuxDesign">UI/UX Design</label>
+                                </div>
+                                
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="backendDev" name="services" value="backend-development">
+                                    <label for="backendDev">Backend Development</label>
+                                </div>
+                                
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="cmsIntegration" name="services" value="cms-integration">
+                                    <label for="cmsIntegration">Content Management System (CMS)</label>
+                                </div>
+                                
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="performanceOpt" name="services" value="performance-optimization">
+                                    <label for="performanceOpt">Performance Optimization</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Timeline (Radio Buttons) -->
+                        <div class="form-group">
+                            <span class="form-label">Project Timeline *</span>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" id="timelineAsap" name="projectTimeline" value="asap" required>
+                                    <label for="timelineAsap">ASAP - Rush Project</label>
+                                </div>
+                                
+                                <div class="radio-item">
+                                    <input type="radio" id="timeline1Month" name="projectTimeline" value="1-month">
+                                    <label for="timeline1Month">Within 1 Month</label>
+                                </div>
+                                
+                                <div class="radio-item">
+                                    <input type="radio" id="timeline3Months" name="projectTimeline" value="3-months">
+                                    <label for="timeline3Months">1-3 Months</label>
+                                </div>
+                                
+                                <div class="radio-item">
+                                    <input type="radio" id="timeline6Months" name="projectTimeline" value="6-months">
+                                    <label for="timeline6Months">3-6 Months</label>
+                                </div>
+                                
+                                <div class="radio-item">
+                                    <input type="radio" id="timelineFlexible" name="projectTimeline" value="flexible">
+                                    <label for="timelineFlexible">Flexible Timeline</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Budget Range -->
+                        <div class="form-group">
+                            <label for="budgetRange">Estimated Budget Range</label>
+                            <select id="budgetRange" name="budgetRange">
+                                <option value="">-- Select budget range --</option>
+                                <option value="under-5k">Under $5,000</option>
+                                <option value="5k-10k">$5,000 - $10,000</option>
+                                <option value="10k-25k">$10,000 - $25,000</option>
+                                <option value="25k-50k">$25,000 - $50,000</option>
+                                <option value="50k-plus">$50,000+</option>
+                                <option value="discuss">Prefer to discuss</option>
+                            </select>
+                        </div>
+                    </fieldset>
+
+                    <!-- Project Description Fieldset -->
+                    <fieldset class="form-fieldset">
+                        <legend>Project Details</legend>
+                        
+                        <!-- Project Description (Textarea) -->
+                        <div class="form-group">
+                            <label for="projectDescription">Project Description *</label>
+                            <textarea id="projectDescription" name="projectDescription" rows="6" required placeholder="Please provide a detailed description of your project, including goals, target audience, desired features, and any specific requirements or preferences you have."></textarea>
+                            <small class="help-text">Be as specific as possible to help me understand your vision and requirements.</small>
+                        </div>
+                        
+                        <!-- Additional Requirements -->
+                        <div class="form-group">
+                            <label for="additionalRequirements">Additional Requirements or Questions</label>
+                            <textarea id="additionalRequirements" name="additionalRequirements" rows="4" placeholder="Any additional technical requirements, questions about the process, or other information you'd like to share."></textarea>
+                        </div>
+                    </fieldset>
+
+                    <!-- Communication Preferences Fieldset -->
+                    <fieldset class="form-fieldset">
+                        <legend>Communication Preferences</legend>
+                        
+                        <!-- Preferred Contact Method -->
+                        <div class="form-group">
+                            <span class="form-label">Preferred Contact Method *</span>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" id="contactEmail" name="contactMethod" value="email" required>
+                                    <label for="contactEmail">Email</label>
+                                </div>
+                                
+                                <div class="radio-item">
+                                    <input type="radio" id="contactPhone" name="contactMethod" value="phone">
+                                    <label for="contactPhone">Phone Call</label>
+                                </div>
+                                
+                                <div class="radio-item">
+                                    <input type="radio" id="contactVideo" name="contactMethod" value="video-call">
+                                    <label for="contactVideo">Video Call (Zoom/Teams)</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Best Time to Contact -->
+                        <div class="form-group">
+                            <label for="bestTime">Best Time to Contact</label>
+                            <select id="bestTime" name="bestTime">
+                                <option value="">-- Select preferred time --</option>
+                                <option value="morning">Morning (9 AM - 12 PM)</option>
+                                <option value="afternoon">Afternoon (12 PM - 5 PM)</option>
+                                <option value="evening">Evening (5 PM - 8 PM)</option>
+                                <option value="flexible">I'm flexible with timing</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Newsletter Subscription -->
+                        <div class="form-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="newsletterSubscribe" name="newsletter" value="subscribe">
+                                <label for="newsletterSubscribe">Subscribe to my newsletter for web development tips and industry updates</label>
+                            </div>
+                        </div>
+                        
+                        <!-- Privacy Agreement -->
+                        <div class="form-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="privacyAgreement" name="privacyAgreement" value="agree" required>
+                                <label for="privacyAgreement">I agree to the privacy policy and consent to having my information used to respond to my inquiry *</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Submit Button -->
+                    <div class="form-submit">
+                        <input type="submit" value="Send Project Inquiry" class="submit-btn">
+                        <p class="form-note">All fields marked with * are required. I'll respond within 24-48 hours.</p>
+                    </div>
+                </form>
+                
+                <!-- Output div for form submission feedback -->
+                <div id="output"></div>
+            </section>
+
+            <!-- Contact Information Section -->
+            <section class="contact-info-section">
+                <h2>Alternative Contact Methods</h2>
+                <div class="contact-info-grid">
+                    <div class="contact-item">
+                        <h3>📧 Email</h3>
+                        <p><a href="mailto:alex@gmail.com">alex@gmail.com</a></p>
+                        <p>I typically respond within 24 hours during business days.</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>📞 Phone</h3>
+                        <p><a href="tel:+15551234567">(555) 123-4567</a></p>
+                        <p>Available Monday-Friday, 9 AM - 6 PM EST</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>📍 Location</h3>
+                        <p><strong>New York, State</strong></p>
+                        <p>Available for local meetings and remote collaboration worldwide</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Social Media & Professional Links Section -->
+            <section class="social-links-section">
+                <h2>Connect With Me Online</h2>
+                <div class="social-grid">
+                    <div class="social-card">
+                        <h3>Professional Networks</h3>
+                        <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/alexportfolio" target="_blank" rel="noopener">linkedin.com/in/alexportfolio</a></p>
+                        <p><strong>GitHub:</strong> <a href="https://github.com/alexportfolio" target="_blank" rel="noopener">github.com/alexportfolio</a></p>
+                        <p><strong>Portfolio Site:</strong> <a href="https://alexportfolio.dev" target="_blank" rel="noopener">alexportfolio.dev</a></p>
+                    </div>
+                    
+                    <div class="social-card">
+                        <h3>Social Media</h3>
+                        <p><strong>Twitter:</strong> <a href="https://twitter.com/alexportfolio" target="_blank" rel="noopener">@alexportfolio</a></p>
+                        <p><strong>Instagram:</strong> <a href="https://instagram.com/alexportfolio" target="_blank" rel="noopener">@alexportfolio</a></p>
+                        <p><em>Follow for behind-the-scenes content and industry insights</em></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="faq-section">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>What's your typical project timeline?</h3>
+                        <p>Project timelines vary based on scope and complexity. A simple responsive website might take <strong>2-4 weeks</strong>, while complex applications with custom functionality can take several months. I provide detailed timelines during our initial consultation.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Do you work with clients remotely?</h3>
+                        <p>Absolutely! I work with clients <em>worldwide</em> and have established processes for remote collaboration, including regular check-ins, project management tools, and screen sharing sessions.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>What technologies do you specialize in?</h3>
+                        <p>I primarily work with <strong>HTML5, CSS3, JavaScript</strong>, and modern frameworks like React. I specialize in responsive design using CSS Grid and Flexbox, and can recommend the best tech stack for your project.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Do you create mobile-friendly websites?</h3>
+                        <p>Yes! All my websites use responsive design principles and are built with a mobile-first approach. This ensures your site looks and works perfectly on phones, tablets, and desktops.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <nav class="footer-nav">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="interests.html">Interests</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Email: alex@gmail.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Location: New York, State</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Connect With Me</h3>
+                    <p>LinkedIn | GitHub | Twitter</p>
+                    <p>Follow me for updates on my latest work and industry insights.</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Alex Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript file for form handling -->
+    <script src="script.js"></script>
+</body>
+</html>

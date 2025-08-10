@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+    Developer: Alex
+    Date: August 8, 2025
+    File Name: index.html
+    Description: Personal portfolio homepage with responsive CSS Grid/Flexbox layout for Assessment 3
+    Updated: Added CSS Grid layout structure and enhanced responsive design
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio - Welcome</title>
+    
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Grid Container: Uses CSS Grid for overall page layout -->
+    <div class="page-grid">
+        <!-- Header Section: Contains site branding and main navigation -->
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <div class="logo-img">AP</div>
+                        <h1>Alex Portfolio</h1>
+                    </div>
+                    <!-- Main Navigation: Flexbox layout for responsive navigation -->
+                    <nav class="main-nav">
+                        <ul class="nav-list">
+                            <li><a href="index.html" class="active">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="interests.html">Interests</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Area: Uses CSS Grid for content layout -->
+        <main class="main-content">
+            <div class="container">
+                <!-- Hero Section: Welcome banner with flexbox centering -->
+                <section class="hero-section">
+                    <div class="hero-content">
+                        <h1>Welcome to My Portfolio</h1>
+                        <p class="hero-description">Hi, I'm Alex, a passionate web developer and designer with a love for creating engaging digital experiences. This portfolio showcases my journey, skills, and the projects I've worked on.</p>
+                        <div class="hero-image">
+                            <img src="assests/person.jpg" alt="Alex" />
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Features Grid: CSS Grid layout for main content cards -->
+                <section class="features-grid">
+                    <div class="feature-card">
+                        <div class="card-icon">👤</div>
+                        <h3>About Me</h3>
+                        <p>I'm a dedicated professional with experience in <strong>web development</strong>, <em>UI/UX design</em>, and project management. I believe in creating solutions that are both functional and beautiful, focusing on user experience and modern design principles.</p>
+                        <a href="about.html" class="card-link">Learn More</a>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="card-icon">⚡</div>
+                        <h3>My Skills</h3>
+                        <p>Proficient in <strong>HTML5, CSS3, JavaScript</strong>, and modern frameworks like React and Vue.js. I also have experience with graphic design tools, responsive design, and agile development methodologies that help bring ideas to life.</p>
+                        <a href="about.html#skills" class="card-link">View Skills</a>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="card-icon">🚀</div>
+                        <h3>Latest Projects</h3>
+                        <p>From responsive websites to interactive web applications, I've worked on diverse projects that challenge me to grow as a developer and designer. Each project teaches me something new about the craft.</p>
+                        <a href="gallery.html" class="card-link">View Gallery</a>
+                    </div>
+                </section>
+
+                <!-- Services Section: Flexbox layout for service offerings -->
+                <section class="services-section">
+                    <h2 class="section-title">What I Do</h2>
+                    <div class="services-flex">
+                        <div class="service-item">
+                            <div class="service-icon">💻</div>
+                            <h4>Frontend Development</h4>
+                            <p>Creating beautiful, responsive websites using modern HTML, CSS, and JavaScript. I focus on clean code, accessibility, and performance optimization to ensure the best user experience.</p>
+                            <img src="assests/e-coomerce.jpg" alt="Frontend Development gmail" class="service-image" />
+                        </div>
+                        
+                        <div class="service-item">
+                            <div class="service-icon">🎨</div>
+                            <h4>UI/UX Design</h4>
+                            <p>Designing intuitive user interfaces that provide excellent user experiences. I believe good design should be both beautiful and functional, always keeping the user at the center of the design process.</p>
+                            <img src="assests/Design.jpg" alt="UI/UX Design gmail" class="service-image" />
+                        </div>
+                        
+                        <div class="service-item">
+                            <div class="service-icon">🔧</div>
+                            <h4>Problem Solving</h4>
+                            <p>I enjoy tackling complex challenges and finding creative solutions. Every project is an opportunity to learn and improve my skills while delivering value to clients and users.</p>
+                            <img src="assests/corporate.jpg" alt="Problem Solving gmail" class="service-image" />
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Technologies Section: CSS Grid for technology showcase -->
+                <section class="technologies-section">
+                    <h2 class="section-title">Technologies I Work With</h2>
+                    <div class="tech-grid">
+                        <div class="tech-category">
+                            <h4>Frontend</h4>
+                            <ul class="tech-list">
+                                <li>HTML5</li>
+                                <li>CSS3/SCSS</li>
+                                <li>JavaScript (ES6+)</li>
+                                <li>React</li>
+                                <li>Vue.js</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-category">
+                            <h4>Design Tools</h4>
+                            <ul class="tech-list">
+                                <li>Figma</li>
+                                <li>Adobe Creative Suite</li>
+                                <li>Sketch</li>
+                                <li>Canva</li>
+                                <li>InVision</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-category">
+                            <h4>Development Tools</h4>
+                            <ul class="tech-list">
+                                <li>Git/GitHub</li>
+                                <li>VS Code</li>
+                                <li>Webpack</li>
+                                <li>npm/yarn</li>
+                                <li>Chrome DevTools</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-category">
+                            <h4>Backend & Others</h4>
+                            <ul class="tech-list">
+                                <li>Node.js</li>
+                                <li>Express</li>
+                                <li>MongoDB</li>
+                                <li>REST APIs</li>
+                                <li>Responsive Design</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer Section: Flexbox layout for footer content -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <!-- Footer navigation section -->
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <nav class="footer-nav">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="interests.html">Interests</a></li>
+                                <li><a href="gallery.html">Gallery</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    
+                    <!-- Contact information section -->
+                    <div class="footer-section">
+                        <h4>Contact Info</h4>
+                        <div class="contact-info">
+                            <p>📧 alex@gmail.com</p>
+                            <p>📱 (555) 123-4567</p>
+                            <p>📍 New York, State</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Social media section -->
+                    <div class="footer-section">
+                        <h4>Connect With Me</h4>
+                        <div class="social-links">
+                            <p>🔗 LinkedIn | GitHub | Twitter</p>
+                            <p>Follow me for updates on my latest work and industry insights.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Copyright section -->
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Alex Portfolio. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

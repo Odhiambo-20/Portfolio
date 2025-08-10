@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+    Developer: Alex
+    Date: August 8, 2025
+    File Name: about.html
+    Description: About Me page with consistent CSS Grid/Flexbox layout for Assessment 3
+    Updated: Applied consistent page grid layout structure
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Alex Portfolio</title>
+    
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Grid Container: Uses CSS Grid for overall page layout -->
+    <div class="page-grid">
+        <!-- Header Section: Contains site branding and main navigation -->
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <div class="logo-img">AP</div>
+                        <h1>Alex Portfolio</h1>
+                    </div>
+                    <!-- Main Navigation: Flexbox layout for responsive navigation -->
+                    <nav class="main-nav">
+                        <ul class="nav-list">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html" class="active">About</a></li>
+                            <li><a href="interests.html">Interests</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div class="container">
+                <!-- Page Title Section -->
+                <section class="page-title">
+                    <h1>About Me</h1>
+                    <p>Learn more about my background, experience, and what drives my passion for web development and design.</p>
+                </section>
+
+                <!-- Personal Background Section: CSS Grid Layout -->
+                <section class="about-intro-section">
+                    <div class="intro-content">
+                        <div class="intro-text">
+                            <h2>My Background</h2>
+                            <p>I began my journey in web development <strong>5 years ago</strong> with a curiosity about how websites work. What started as a hobby quickly became a passion, leading me to pursue formal education and professional opportunities in the field.</p>
+                            <p>Today, I specialize in creating <em>responsive, user-friendly websites</em> that not only look great but also provide excellent functionality and user experience. My approach combines technical expertise with creative problem-solving.</p>
+                        </div>
+                        <div class="intro-image">
+                            <img src="assests/corporate.jpg" alt="Professional workspace showing web development" />
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Education & Experience Grid -->
+                <section class="education-section">
+                    <h2 class="section-title">Education & Professional Journey</h2>
+                    <div class="education-grid">
+                        <div class="education-card">
+                            <div class="card-icon">🎓</div>
+                            <h3>Education</h3>
+                            <div class="education-item">
+                                <h4>Bachelor of Science in Computer Science</h4>
+                                <p class="institution">State University, 2020</p>
+                                <p>Focused on software engineering, data structures, and web technologies.</p>
+                            </div>
+                            <div class="education-item">
+                                <h4>Web Development Bootcamp</h4>
+                                <p class="institution">Tech Institute, 2021</p>
+                                <p>Intensive program covering modern web development frameworks and best practices.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="education-card">
+                            <div class="card-icon">🏆</div>
+                            <h3>Certifications</h3>
+                            <div class="education-item">
+                                <h4>Certified Frontend Developer</h4>
+                                <p class="institution">Professional Development Institute, 2022</p>
+                                <p>Advanced certification in modern frontend technologies and frameworks.</p>
+                            </div>
+                            <div class="education-item">
+                                <h4>UI/UX Design Certificate</h4>
+                                <p class="institution">Design Academy, 2023</p>
+                                <p>Comprehensive training in user experience design and interface development.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Skills and Expertise Section: CSS Grid -->
+                <section class="skills-section" id="skills">
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <div class="skill-icon">💻</div>
+                            <h4>Frontend Technologies</h4>
+                            <div class="skill-list">
+                                <span class="skill-tag">HTML5</span>
+                                <span class="skill-tag">CSS3</span>
+                                <span class="skill-tag">JavaScript (ES6+)</span>
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">Vue.js</span>
+                                <span class="skill-tag">Bootstrap</span>
+                                <span class="skill-tag">Tailwind CSS</span>
+                                <span class="skill-tag">SASS/SCSS</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <div class="skill-icon">⚙️</div>
+                            <h4>Backend & Tools</h4>
+                            <div class="skill-list">
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">Express</span>
+                                <span class="skill-tag">MongoDB</span>
+                                <span class="skill-tag">Git/GitHub</span>
+                                <span class="skill-tag">Webpack</span>
+                                <span class="skill-tag">npm</span>
+                                <span class="skill-tag">VS Code</span>
+                                <span class="skill-tag">REST APIs</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <div class="skill-icon">🎨</div>
+                            <h4>Design & UX</h4>
+                            <div class="skill-list">
+                                <span class="skill-tag">Adobe Creative Suite</span>
+                                <span class="skill-tag">Figma</span>
+                                <span class="skill-tag">Sketch</span>
+                                <span class="skill-tag">UI/UX Design</span>
+                                <span class="skill-tag">Responsive Design</span>
+                                <span class="skill-tag">Prototyping</span>
+                                <span class="skill-tag">User Research</span>
+                                <span class="skill-tag">Wireframing</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <div class="skill-icon">🤝</div>
+                            <h4>Soft Skills</h4>
+                            <div class="skill-list">
+                                <span class="skill-tag">Problem Solving</span>
+                                <span class="skill-tag">Team Collaboration</span>
+                                <span class="skill-tag">Project Management</span>
+                                <span class="skill-tag">Client Communication</span>
+                                <span class="skill-tag">Time Management</span>
+                                <span class="skill-tag">Creative Thinking</span>
+                                <span class="skill-tag">Continuous Learning</span>
+                                <span class="skill-tag">Leadership</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Philosophy Section -->
+                <section class="philosophy-section">
+                    <h2 class="section-title">My Philosophy</h2>
+                    <div class="philosophy-content">
+                        <div class="philosophy-text">
+                            <p>I believe that great web development is about more than just writing code—it's about <strong>solving problems</strong> and creating meaningful experiences for users. Every project is an opportunity to learn something new and push the boundaries of what's possible.</p>
+                            
+                            <h3>My Approach</h3>
+                            <div class="approach-grid">
+                                <div class="approach-item">
+                                    <div class="approach-icon">👥</div>
+                                    <h4>User-Centered Design</h4>
+                                    <p>Always considering the end user's needs and experience in every decision</p>
+                                </div>
+                                
+                                <div class="approach-item">
+                                    <div class="approach-icon">🔧</div>
+                                    <h4>Clean, Maintainable Code</h4>
+                                    <p>Writing code that's not just functional, but readable and scalable</p>
+                                </div>
+                                
+                                <div class="approach-item">
+                                    <div class="approach-icon">📚</div>
+                                    <h4>Continuous Learning</h4>
+                                    <p>Staying current with new technologies and best practices</p>
+                                </div>
+                                
+                                <div class="approach-item">
+                                    <div class="approach-icon">🤝</div>
+                                    <h4>Collaboration</h4>
+                                    <p>Working effectively with designers, developers, and stakeholders</p>
+                                </div>
+                            </div>
+                            
+                            <blockquote class="philosophy-quote">
+                                <p><em>"The best websites are those that users don't have to think about—they just work beautifully and intuitively."</em></p>
+                            </blockquote>
+                        </div>
+                        
+                        <div class="philosophy-image">
+                            <img src="assests/Design.jpg" alt="Design thinking and user experience planning" />
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Fun Facts Section -->
+                <section class="fun-facts-section">
+                    <h2 class="section-title">Fun Facts About Me</h2>
+                    <div class="fun-facts-grid">
+                        <div class="fun-fact-card">
+                            <div class="fact-icon">🎸</div>
+                            <h4>When I'm Not Coding</h4>
+                            <p>I enjoy hiking, photography, and exploring new coffee shops. I find that stepping away from the screen often leads to the best creative solutions! I also play guitar and love discovering new music.</p>
+                        </div>
+                        
+                        <div class="fun-fact-card">
+                            <div class="fact-icon">💭</div>
+                            <h4>Favorite Quote</h4>
+                            <p><em>"Design is not just what it looks like and feels like. Design is how it works."</em> - Steve Jobs</p>
+                            <p>This quote perfectly captures my approach to web development.</p>
+                        </div>
+                        
+                        <div class="fun-fact-card">
+                            <div class="fact-icon">🚀</div>
+                            <h4>Always Learning</h4>
+                            <p>Currently exploring machine learning applications in web development and studying advanced CSS animations and interactions. I believe in staying ahead of the curve!</p>
+                        </div>
+                        
+                        <div class="fun-fact-card">
+                            <div class="fact-icon">☕</div>
+                            <h4>Coffee Enthusiast</h4>
+                            <p>I'm passionate about coffee culture and enjoy trying different brewing methods. There's nothing like a perfect cup of coffee to fuel a productive coding session!</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <nav class="footer-nav">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="interests.html">Interests</a></li>
+                                <li><a href="gallery.html">Gallery</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Contact Info</h4>
+                        <div class="contact-info">
+                            <p>📧 alex@gmail.com</p>
+                            <p>📱 (555) 123-4567</p>
+                            <p>📍 New York, State</p>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Connect With Me</h4>
+                        <div class="social-links">
+                            <p>🔗 LinkedIn | GitHub | Twitter</p>
+                            <p>Follow me for updates on my latest work and industry insights.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Alex Portfolio. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

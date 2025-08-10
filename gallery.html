@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+    Developer: Alex
+    Date: August 8, 2025
+    File Name: gallery.html
+    Description: Gallery page with dynamic column layout using CSS Grid for Assessment 4
+    Updated: Added video and audio elements, enhanced image gallery with full-size view
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Alex Portfolio</title>
+    
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Grid Container: Uses CSS Grid for overall page layout -->
+    <div class="page-grid">
+        <!-- Header Section: Contains site branding and main navigation -->
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <div class="logo-img">AP</div>
+                        <h1>Alex Portfolio</h1>
+                    </div>
+                    <!-- Main Navigation: Flexbox layout for responsive navigation -->
+                    <nav class="main-nav">
+                        <ul class="nav-list">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="interests.html">Interests</a></li>
+                            <li><a href="gallery.html" class="active">Gallery</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div class="container">
+                <!-- Page Title Section -->
+                <section class="page-title">
+                    <h1>Gallery</h1>
+                    <p>A visual showcase of my work, projects, and creative endeavors in web development and photography.</p>
+                </section>
+
+                <!-- Video Section -->
+                <section class="video-section">
+                    <h2>Featured Video</h2>
+                    <p>Watch this demo of one of my recent web development projects.</p>
+                    
+                    <!-- HTML5 Video Element with controls -->
+                    <div class="video-container">
+                        <video width="800" height="450" controls>
+                            <source src="assests/web dev.mp4" type="video/mp4">
+                            <source src="https://www.youtube.com/watch?v=j6Ule7GXaRs" type="video/webm">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p class="video-caption">Demo of responsive e-commerce website I developed</p>
+                    </div>
+                </section>
+
+                <!-- Audio Section -->
+                <section class="audio-section">
+                    <h2>Audio Introduction</h2>
+                    <p>Listen to my thoughts on modern web development practices.</p>
+                    
+                    <!-- HTML5 Audio Element with controls -->
+                    <div class="audio-container">
+                        <audio controls>
+                            <source src="assests/Web dev.mp3" type="audio/mpeg">
+                            <source src="assests/Web dev.mp3" type="audio/ogg">
+                            Your browser does not support the audio element.
+                        </audio>
+                        <p class="audio-caption">My perspective on current web development trends</p>
+                    </div>
+                </section>
+
+                <!-- Web Projects Section: Dynamic CSS Grid Layout -->
+                <section class="gallery-section">
+                    <h2>Web Development Projects</h2>
+                    <p class="section-description">Professional web development projects showcasing modern design and functionality.</p>
+                    
+                    <!-- Dynamic Gallery Grid: Adapts to browser width with auto-fit columns -->
+                    <div class="dynamic-gallery-grid">
+                        <!-- Project 1 -->
+                        <div class="gallery-card">
+                            <div class="image-container">
+                                <a href="assests/e-coomerce-full.jpg" target="_blank">
+                                    <img src="assests/e-coomerce.jpg" alt="E-Commerce Site" />
+                                    <div class="image-overlay">
+                                        <div class="overlay-content">
+                                            <h4>View Full Size</h4>
+                                            <p>E-Commerce Platform</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="card-content">
+                                <h4>Online Store</h4>
+                                <p>Responsive e-commerce platform with modern design and seamless user experience. Built with HTML5, CSS3, and JavaScript.</p>
+                                <div class="project-tags">
+                                    <span class="tag">E-Commerce</span>
+                                    <span class="tag">Responsive</span>
+                                    <span class="tag">JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 2 -->
+                        <div class="gallery-card">
+                            <div class="image-container">
+                                <a href="assests/dashboard-full.jpg" target="_blank">
+                                    <img src="assests/pexels-pixabay-38519.jpg" alt="Modern Website Dashboard" />
+                                    <div class="image-overlay">
+                                        <div class="overlay-content">
+                                            <h4>View Full Size</h4>
+                                            <p>Dashboard Interface</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="card-content">
+                                <h4>Dashboard Interface</h4>
+                                <p>Interactive dashboard with real-time data visualization and user-friendly controls for business analytics.</p>
+                                <div class="project-tags">
+                                    <span class="tag">Dashboard</span>
+                                    <span class="tag">Data Viz</span>
+                                    <span class="tag">React</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Project 3 -->
+                        <div class="gallery-card">
+                            <div class="image-container">
+                                <a href="assests/portfolio-full.jpg" target="_blank">
+                                    <img src="assests/portfolio.jpg" alt="Portfolio Site" />
+                                    <div class="image-overlay">
+                                        <div class="overlay-content">
+                                            <h4>View Full Size</h4>
+                                            <p>Artist Portfolio</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="card-content">
+                                <h4>Artist Portfolio</h4>
+                                <p>Clean, minimalist portfolio showcasing creative work with smooth animations and modern layout.</p>
+                                <div class="project-tags">
+                                    <span class="tag">Portfolio</span>
+                                    <span class="tag">Animation</span>
+                                    <span class="tag">CSS Grid</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Photography Section: Masonry-style Grid Layout -->
+                <section class="gallery-section">
+                    <h2 class="section-title">Photography</h2>
+                    <p class="section-description">Visual storytelling through the lens - landscapes, street photography, and creative compositions.</p>
+                    
+                    <!-- Photography Grid: Different sizing for visual variety -->
+                    <div class="photography-grid">
+                        <!-- Photo 1 - Large -->
+                        <div class="photo-card large">
+                            <div class="image-container">
+                                <a href="assests/mountain-full.jpg" target="_blank">
+                                    <img src="assests/mountain.jpg" alt="Mountain Landscape" />
+                                    <div class="image-overlay">
+                                        <div class="overlay-content">
+                                            <h4>View Full Size</h4>
+                                            <p>Mountain Vista</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Photo 2 - Medium -->
+                        <div class="photo-card medium">
+                            <div class="image-container">
+                                <a href="assests/urban-full.jpg" target="_blank">
+                                    <img src="assests/urban.jpg" alt="Urban Architecture" />
+                                    <div class="image-overlay">
+                                        <div class="overlay-content">
+                                            <h4>View Full Size</h4>
+                                            <p>City Lines</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Photo 3 - Medium -->
+                        <div class="photo-card medium">
+                            <div class="image-container">
+                                <a href="assests/nature-full.jpg" target="_blank">
+                                    <img src="assests/nature.jpg" alt="Nature Close-up" />
+                                    <div class="image-overlay">
+                                        <div class="overlay-content">
+                                            <h4>View Full Size</h4>
+                                            <p>Natural Details</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <nav class="footer-nav">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="interests.html">Interests</a></li>
+                                <li><a href="gallery.html">Gallery</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Contact Info</h4>
+                        <div class="contact-info">
+                            <p>📧 alex@gmail.com</p>
+                            <p>📱 (555) 123-4567</p>
+                            <p>📍 New York, State</p>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Connect With Me</h4>
+                        <div class="social-links">
+                            <p>🔗 LinkedIn | GitHub | Twitter</p>
+                            <p>Follow me for updates on my latest work and industry insights.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Alex Portfolio. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+    Developer: Alex
+    Date: August 8, 2025
+    File Name: interests.html
+    Description: My Interests page with consistent CSS Grid/Flexbox layout for Assessment 3
+    Updated: Applied consistent page grid layout structure
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Interests - Alex Portfolio</title>
+    
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Grid Container: Uses CSS Grid for overall page layout -->
+    <div class="page-grid">
+        <!-- Header Section: Contains site branding and main navigation -->
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <div class="logo-img">AP</div>
+                        <h1>Alex Portfolio</h1>
+                    </div>
+                    <!-- Main Navigation: Flexbox layout for responsive navigation -->
+                    <nav class="main-nav">
+                        <ul class="nav-list">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="interests.html" class="active">Interests</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div class="container">
+                <!-- Page Title Section -->
+                <section class="page-title">
+                    <h1>My Interests</h1>
+                    <p>Discover what inspires me beyond coding - from professional development to personal hobbies that fuel my creativity.</p>
+                </section>
+
+                <!-- Professional Interests Section: CSS Grid Layout -->
+                <section class="professional-interests-section">
+                    <h2 class="section-title">Professional Interests</h2>
+                    <div class="interests-grid">
+                        <div class="interest-card">
+                            <div class="card-icon">🤖</div>
+                            <h3>Emerging Technologies</h3>
+                            <p>I'm fascinated by <strong>artificial intelligence</strong> and <em>machine learning</em> applications in web development. Currently exploring how AI can enhance user experiences and automate development processes.</p>
+                            <div class="tech-focus">
+                                <span class="focus-tag">AI/ML</span>
+                                <span class="focus-tag">Automation</span>
+                                <span class="focus-tag">ChatGPT API</span>
+                            </div>
+                        </div>
+                        
+                        <div class="interest-card">
+                            <div class="card-icon">⚡</div>
+                            <h3>Web Performance</h3>
+                            <p>Passionate about creating lightning-fast websites through performance optimization, including <strong>Core Web Vitals</strong>, lazy loading, and efficient caching strategies.</p>
+                            <div class="tech-focus">
+                                <span class="focus-tag">Core Web Vitals</span>
+                                <span class="focus-tag">Optimization</span>
+                                <span class="focus-tag">Caching</span>
+                            </div>
+                        </div>
+                        
+                        <div class="interest-card">
+                            <div class="card-icon">♿</div>
+                            <h3>Accessibility</h3>
+                            <p>Committed to building inclusive web experiences that work for everyone, regardless of their abilities or the technology they use to access the web.</p>
+                            <div class="tech-focus">
+                                <span class="focus-tag">WCAG</span>
+                                <span class="focus-tag">Screen Readers</span>
+                                <span class="focus-tag">Inclusive Design</span>
+                            </div>
+                        </div>
+                        
+                        <div class="interest-card">
+                            <div class="card-icon">📱</div>
+                            <h3>Progressive Web Apps</h3>
+                            <p>Exploring the future of web applications with <em>PWAs</em>, service workers, and offline-first design principles that blur the line between web and native apps.</p>
+                            <div class="tech-focus">
+                                <span class="focus-tag">PWAs</span>
+                                <span class="focus-tag">Service Workers</span>
+                                <span class="focus-tag">Offline-first</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Personal Hobbies Section: Flexbox Layout -->
+                <section class="personal-hobbies-section">
+                    <h2 class="section-title">Personal Hobbies</h2>
+                    <div class="hobbies-flex">
+                        <div class="hobby-card">
+                            <div class="hobby-image">
+                                <img src="assests/mountain.jpg" alt="Mountain landscape photography" />
+                            </div>
+                            <div class="hobby-content">
+                                <div class="hobby-icon">📸</div>
+                                <h4>Photography</h4>
+                                <p>I love capturing moments and landscapes through my camera lens. Photography has taught me about <strong>composition, lighting, and visual storytelling</strong>—skills that directly translate to web design.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="hobby-card">
+                            <div class="hobby-image">
+                                <img src="assests/nature.jpg" alt="Hiking trail in nature" />
+                            </div>
+                            <div class="hobby-content">
+                                <div class="hobby-icon">🥾</div>
+                                <h4>Hiking & Nature</h4>
+                                <p>Nothing beats a good hike to clear the mind and find inspiration. Some of my best coding solutions have come to me while walking through nature trails.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="hobby-card">
+                            <div class="hobby-image">
+                                <img src="assests/coffee.jpg" alt="Coffee shop interior" />
+                            </div>
+                            <div class="hobby-content">
+                                <div class="hobby-icon">☕</div>
+                                <h4>Coffee Culture</h4>
+                                <p>I'm a coffee enthusiast who enjoys exploring local coffee shops and learning about different brewing methods. Great coffee fuels great code!</p>
+                            </div>
+                        </div>
+                        
+                        <div class="hobby-card">
+                            <div class="hobby-image">
+                                <img src="assests/reading.jpg" alt="Stack of books" />
+                            </div>
+                            <div class="hobby-content">
+                                <div class="hobby-icon">📚</div>
+                                <h4>Reading</h4>
+                                <p>From technical books to fiction, reading broadens my perspective and keeps me learning. Currently reading about <em>design thinking</em> and user psychology.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Learning Goals Section -->
+                <section class="learning-goals-section">
+                    <h2 class="section-title">Current Learning Goals</h2>
+                    <div class="goals-content">
+                        <h3>2025 Focus Areas</h3>
+                        <ul class="goals-list">
+                            <li>
+                                <strong>Advanced CSS:</strong> Mastering CSS Grid, Flexbox, and modern layout techniques including container queries and cascade layers
+                            </li>
+                            <li>
+                                <strong>JavaScript Frameworks:</strong> Deepening my knowledge of React and exploring Vue.js, Svelte, and Next.js
+                            </li>
+                            <li>
+                                <strong>Backend Development:</strong> Expanding skills in Node.js, Express, and database management with PostgreSQL and MongoDB
+                            </li>
+                            <li>
+                                <strong>DevOps & Deployment:</strong> Learning about CI/CD pipelines, Docker, and cloud platforms like AWS and Vercel
+                            </li>
+                            <li>
+                                <strong>Design Systems:</strong> Creating and maintaining consistent design languages and component libraries
+                            </li>
+                            <li>
+                                <strong>Web Security:</strong> Understanding OWASP top 10, implementing secure authentication, and protecting against common vulnerabilities
+                            </li>
+                        </ul>
+                        
+                        <div class="learning-quote">
+                            <p><em>"The tech industry moves fast, and I believe in staying ahead of the curve through continuous learning and experimentation."</em></p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Creative Outlets Section -->
+                <section class="creative-outlets-section">
+                    <h2 class="section-title">Creative Outlets</h2>
+                    <div class="creative-grid">
+                        <div class="creative-card">
+                            <div class="creative-icon">🎨</div>
+                            <h4>Digital Art</h4>
+                            <p>Experimenting with <strong>digital illustration</strong> and graphic design in my spare time. These creative exercises help me think differently about visual problem-solving and user interface design.</p>
+                        </div>
+                        
+                        <div class="creative-card">
+                            <div class="creative-icon">🎵</div>
+                            <h4>Music</h4>
+                            <p>Playing guitar and discovering new music genres. Music theory has surprisingly similar patterns to programming logic, and both require creativity and technical precision!</p>
+                        </div>
+                        
+                        <div class="creative-card">
+                            <div class="creative-icon">🍳</div>
+                            <h4>Cooking</h4>
+                            <p>Like coding, cooking is both an art and a science. I enjoy experimenting with new recipes and techniques in the kitchen, following precise instructions while adding creative flair.</p>
+                        </div>
+                        
+                        <div class="creative-card">
+                            <div class="creative-icon">✍️</div>
+                            <h4>Writing</h4>
+                            <p>Occasionally writing blog posts about web development and sharing knowledge with the community. Writing helps clarify my thoughts and helps others learn from my experiences.</p>
+                        </div>
+                        
+                        <div class="creative-card">
+                            <div class="creative-icon">🎮</div>
+                            <h4>Game Design</h4>
+                            <p>Exploring interactive media and game development as a hobby. It combines programming, design, and storytelling in fascinating ways that inform my web development approach.</p>
+                        </div>
+                        
+                        <div class="creative-card">
+                            <div class="creative-icon">🌱</div>
+                            <h4>Gardening</h4>
+                            <p>Growing plants teaches patience, planning, and attention to detail—qualities that translate well to software development. Plus, it's a great way to disconnect from screens!</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Inspiration Sources Section -->
+                <section class="inspiration-section">
+                    <h2 class="section-title">What Inspires Me</h2>
+                    <div class="inspiration-content">
+                        <div class="inspiration-text">
+                            <p>My inspiration comes from many sources, both within and outside the tech world. I find that the best ideas often emerge when different disciplines intersect.</p>
+                            
+                            <div class="inspiration-sources">
+                                <div class="source-category">
+                                    <h4>🌟 Design Inspiration</h4>
+                                    <p>Following designers like Dieter Rams, studying Japanese minimalism, and observing how nature solves complex problems with elegant simplicity.</p>
+                                </div>
+                                
+                                <div class="source-category">
+                                    <h4>🚀 Tech Innovation</h4>
+                                    <p>Staying updated with emerging technologies, attending virtual conferences, and learning from industry leaders who push boundaries.</p>
+                                </div>
+                                
+                                <div class="source-category">
+                                    <h4>🎭 Art & Culture</h4>
+                                    <p>Museums, galleries, films, and books provide fresh perspectives on storytelling, composition, and user experience design.</p>
+                                </div>
+                                
+                                <div class="source-category">
+                                    <h4>🌍 Travel & People</h4>
+                                    <p>Different cultures approach problems uniquely. Understanding diverse perspectives makes me a better designer and developer.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="inspiration-image">
+                            <img src="assests/portfolio.jpg" alt="Creative workspace with design elements" />
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <nav class="footer-nav">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="interests.html">Interests</a></li>
+                                <li><a href="gallery.html">Gallery</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Contact Info</h4>
+                        <div class="contact-info">
+                            <p>📧 alex@gmail.com</p>
+                            <p>📱 (555) 123-4567</p>
+                            <p>📍 New York, State</p>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Connect With Me</h4>
+                        <div class="social-links">
+                            <p>🔗 LinkedIn | GitHub | Twitter</p>
+                            <p>Follow me for updates on my latest work and industry insights.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Alex Portfolio. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
